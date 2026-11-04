@@ -464,7 +464,7 @@
 			//"[This unit] gains the [Mist Form] status for [3] turn(s) <for units without [Cooldown]>",
 			//"No defensive terrain bonus"
 	],
-		//"promotions": ["From the Shadows"],
+		"promotions": ["From the Shadows"],
 		"attackSound": "metalhit"
 	},
 
@@ -500,6 +500,129 @@
 	// 		"[+1] Strength <for every [1.0*[Era number]*[Era number] + 3*[Era number]]>",
 	// 	],
 	// },
+
+	// Allayi2 GP
+// Allayi Great Persons
+
+	{
+		"name": "Allayi Engineer",
+		"replaces": "Great Engineer",
+		"uniqueTo": "Allayi2",
+		"unitType": "Civilian",
+		"uniques": [
+		// "Will not be displayed in Civilopedia",
+		"Can speed up construction of a building",
+		"Can instantly construct a [Allayi Manufactory] improvement <by consuming this unit>",
+		"Uncapturable",
+		"Is part of Great Person group [Allayi Production]",
+		"Unbuildable"
+		],
+		"movement": 2
+	},
+	{
+		"name": "Allayi Merchant",
+		"replaces": "Great Merchant",
+		"uniqueTo": "Allayi2",
+		"unitType": "Civilian",
+		"uniques": [
+		// "Will not be displayed in Civilopedia",
+		"Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence",
+		"Can instantly construct a [Allayi Customs House] improvement <by consuming this unit>",
+		"Uncapturable",
+		"Is part of Great Person group [Allayi Gold]",
+		"Unbuildable"
+		],
+		"movement": 2
+	},
+	{
+		"name": "Allayi Scientist",
+		"replaces": "Great Scientist",
+		"uniqueTo": "Allayi2",
+		"unitType": "Civilian",
+		"uniques": [
+		// "Will not be displayed in Civilopedia",
+		"Can hurry technology research",
+		"Can instantly construct a [Allayi Academy] improvement <by consuming this unit>",
+		"Uncapturable",
+		"Is part of Great Person group [Allayi Science]",
+		"Unbuildable"
+		],
+		"movement": 2
+	},
+	{
+		"name": "Allayi Artist",
+		"replaces": "Great Artist",
+		"uniqueTo": "Allayi2",
+		"unitType": "Civilian",
+		"uniques": [
+		// "Will not be displayed in Civilopedia",
+		"Empire enters a [8]-turn Golden Age <by consuming this unit>",
+		"Can instantly construct a [Allayi Landmark] improvement <by consuming this unit>",
+		"Uncapturable",
+		"Is part of Great Person group [Allayi Culture]",
+		"Unbuildable"
+		],
+		"movement": 2
+	},
+	{
+		"name": "Allayi General",
+		"replaces": "Great General",
+		"uniqueTo": "Allayi2",
+		"unitType": "Civilian",
+		"uniques": [
+		// "Will not be displayed in Civilopedia",
+		"Empire enters a [8]-turn Golden Age <by consuming this unit>",
+		"Can instantly construct a [Allayi Citadel] improvement <by consuming this unit>",
+		"Uncapturable",
+		"Can be earned through combat",
+		"Is part of Great Person group [Allayi War]",
+		"Unbuildable"
+		],
+		"movement": 2
+	},
+	{
+		"name": "Allayi Prophet",
+		"replaces": "Great Prophet",
+		"uniqueTo": "Allayi2",
+		"unitType": "Civilian",
+		"uniques": [
+		// "Will not be displayed in Civilopedia",
+		"Can instantly construct a [Allayi Holy Site] improvement <by consuming this unit> <if it hasn't used other actions yet>",
+		"Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
+		"Removes other religions when spreading religion",
+		"May found a religion <by consuming this unit> <if it hasn't used other actions yet>",
+		"May enhance a religion <by consuming this unit> <if it hasn't used other actions yet>",
+		"May enter foreign tiles without open borders",
+		"[-1] Sight",
+		"Is part of Great Person group [Allayi Faith]",
+		"Unbuildable",
+		"Religious Unit",
+		"Only available <when religion is enabled>",
+		"Takes your religion over the one in their birth city"
+		],
+		"movement": 2,
+		"religiousStrength": 1000
+	},
+
+
+	{
+        "name": "Allayi Archer",
+		"unitType": "Archery",
+        "replaces": "Archer",
+		"upgradesTo": "Composite Bowman",
+        "uniqueTo": "Allayi2",
+        "cost": 40,
+        "strength": 5,
+        "rangedStrength": 7,
+        "range": 2,
+        "movement": 2,
+        "promotions": ["Indirect Fire"],
+        "uniques": [],
+		"requiredTech": "Archery",
+		"obsoleteTech": "Construction",
+        "help": "A specialized archer unit capable of firing over obstacles and rough terrain without line-of-sight penalties."
+    },
+
 
 	// Allayi
 	{

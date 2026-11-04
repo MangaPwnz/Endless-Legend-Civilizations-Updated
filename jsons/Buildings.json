@@ -720,6 +720,38 @@
 		"requiredTech": "Education"
 	},
 
+// Allayi2
+{
+	    "name": "AllayiPalace",
+	    "uniqueTo": "Allayi2",
+		"replaces": "Palace",
+	    "cost": 0,
+		"production": 3,
+		"gold": 3,
+		"science": 3,
+		"culture": 1,
+		"happiness": 6,
+		"cityStrength": 2.5,
+		"specialistSlots": {
+			"Scientist": 1,
+			"Artist": 1,
+			"Merchant": 1,
+			"Engineer": 1,
+			//"": 1,
+		},
+	    "uniques": [
+			//Unique building
+			"Only available <in [Capital] cities>",
+	        //"Destroyed when the city is captured",
+			//"Unsellable",
+			"Indicates the capital city",
+			"Destroyed when the city is captured <hidden from users>",
+			//"[+1000]% Great Person generation [in all cities]",
+
+	    ],//tile checkFilter Strategic
+	    "requiredTech": "Agriculture"
+	},
+
 		// Allayi
 	{
 		"name": "Garth of the Allayi",

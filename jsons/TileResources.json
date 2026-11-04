@@ -432,8 +432,47 @@
 					"Generated with weight [10] <in [Hybrid] Regions>",
 					"Generated near City States with weight [15]",
 					"Doesn't generate naturally <in [{Forest} {Hill}] tiles>",
-					"Doesn't generate naturally <in [{Tundra} {Forest}] tiles>"]
+					"Doesn't generate naturally <in [{Tundra} {Forest}] tiles>",
+				]
 	},
+	// 	{
+	// 	"name": "klurs",
+	// 	"resourceType": "Luxury",
+	// 	"terrainsCanBeFoundOn": ["Forest","Tundra","Barren Soil","Ash Drifts","Basalt Plains","Lava Swirl","Scorched Wilds"],
+	// 	"gold": 2,
+	// 	"improvement": "Camp",
+	// 	"improvementStats": {"gold": 1},
+	// 	"uniques": ["Generated with weight [40] <in [Tundra] Regions>",
+	// 				"Generated with weight [10] <in [Forest] Regions>",
+	// 				"Generated near City States with weight [15]"]
+	// },
+	{
+		"name": "Aurigan Pearlss",
+		"resourceType": "Strategic",
+		"terrainsCanBeFoundOn": ["Snow", "Tundra"],
+		"gold": 2,
+		"improvement": "Camp",
+		"improvementStats": {"gold": 1},
+		"uniques": [
+				"Stockpiled",
+				"AI will sell at [2] Gold",
+				//"AI will buy at [3] Gold",
+					// "Generated with weight [5] <in [Jungle] Regions>",
+					// "Generated with weight [30] <in [Forest] Regions>",
+					// "Generated with weight [5] <in [Plains] Regions>",
+					// "Generated with weight [5] <in [Grassland] Regions>",
+					// "Generated with weight [10] <in [Hybrid] Regions>",
+					// "Generated near City States with weight [15]",
+					// "Doesn't generate naturally <in [{Forest} {Hill}] tiles>",
+					// "Doesn't generate naturally <in [{Tundra} {Forest}] tiles>",
+					"Generated on every [18] tiles <in [Snow] tiles>",
+					//"Generated on every [5] tiles <in [Tundra] Regions>",
+					//	"Generated with weight [10] <in [Tundra] Regions>",
+				]
+	},
+
+
+// Roving Clans
 	{
 		"name": "Trade Embargo",
 		"resourceType": "Strategic",

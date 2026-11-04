@@ -1,5 +1,20 @@
 [
-	{
+
+
+
+    {
+		"name": "Flying",
+		"uniques": [
+            "Ignores terrain cost",
+            "May travel on Water tiles without embarking",
+            "Can pass through impassable tiles",
+           // "All tiles cost 1 movement",
+            "Cannot enter ocean tiles",
+            "[1] Movement",
+
+        ]
+	},
+    {
 		"name": "Soul Leech",
 		"uniques": ["Heals [15] damage if it kills a unit"]
 	},

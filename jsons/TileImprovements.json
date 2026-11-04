@@ -1,4 +1,90 @@
 [
+	// Allayi
+    {
+        "name": "Allayi Manufactory",
+        "replaces": "Manufactory",
+        "uniqueTo": "Allayi2",
+        "terrainsCanBeBuiltOn": ["Land"],
+        "production": 4,
+        "uniques": [
+            "Great Improvement",
+            "Tile provides yield without assigned population",
+            "[+1 Production] <after discovering [Chemistry]>",
+            "Removes removable features when built",
+            "Pillaging this improvement yields approximately [+20 Gold]"
+        ]
+    },
+    {
+        "name": "Allayi Customs House",
+        "replaces": "Customs house",
+        "uniqueTo": "Allayi2",
+        "terrainsCanBeBuiltOn": ["Land"],
+        "gold": 4,
+        "uniques": [
+            "Great Improvement",
+            "Tile provides yield without assigned population",
+            "[+1 Gold] <after discovering [Economics]>",
+            "Removes removable features when built",
+            "Pillaging this improvement yields approximately [+20 Gold]"
+        ]
+    },
+    {
+        "name": "Allayi Academy",
+        "replaces": "Academy",
+        "uniqueTo": "Allayi2",
+        "terrainsCanBeBuiltOn": ["Land"],
+        "science": 8,
+        "uniques": [
+            "Great Improvement",
+            "Tile provides yield without assigned population",
+            "[+2 Science] <after discovering [Scientific Theory]>",
+            "[+2 Science] <after discovering [Atomic Theory]>",
+            "Removes removable features when built",
+            "Pillaging this improvement yields approximately [+20 Gold]"
+        ]
+    },
+    {
+        "name": "Allayi Landmark",
+        "replaces": "Landmark",
+        "uniqueTo": "Allayi2",
+        "terrainsCanBeBuiltOn": ["Land"],
+        "culture": 6,
+        "uniques": [
+            "Great Improvement",
+            "Tile provides yield without assigned population",
+            "Removes removable features when built",
+            "Pillaging this improvement yields approximately [+20 Gold]"
+        ]
+    },
+    {
+        "name": "Allayi Citadel",
+        "replaces": "Citadel",
+        "uniqueTo": "Allayi2",
+        "terrainsCanBeBuiltOn": ["Land"],
+        "uniques": [
+            "Great Improvement",
+            "Tile provides yield without assigned population",
+            "Gives a defensive bonus of [100]%",
+            "Adjacent enemy units ending their turn take [30] damage",
+            "Can be built just outside your borders",
+            "Gain control over [all] tiles in a [1]-tile radius",
+            "Removes removable features when built"
+        ]
+    },
+    {
+        "name": "Allayi Holy Site",
+        "replaces": "Holy site",
+        "uniqueTo": "Allayi2",
+        "terrainsCanBeBuiltOn": ["Land"],
+        "faith": 6,
+        "uniques": [
+            "Great Improvement",
+            "Tile provides yield without assigned population",
+            "Removes removable features when built",
+            "Pillaging this improvement yields approximately [+20 Gold]"
+        ]
+    },
+
 	// Ardent Mages
 	{
 		"name": "Industry Pillar",
