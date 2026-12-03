@@ -930,9 +930,10 @@
 			"May not annex cities",
 			//"Comment [May only found one city. Therafter Settlers can only be used to build Fungal Bloom]",
 			"All newly-trained [Spore Bearer] units [in capital] receive the [Accelerated Growth] promotion <starting from the [Industrial era]> <hidden from users>", // Comment explains this on the Spreader unit
-			"Comment [-50% Luxury & Strategic resource production]",
-				"[-50]% [Strategic] resource production <hidden from users>",
-				"[-50]% [Luxury] resource production <hidden from users>",
+			//"Comment [-50% Luxury & Strategic resource production]",
+				"[-50]% [Strategic] resource production",
+				"[-2] Happiness from each type of luxury resource",
+				//"[-50]% [Luxury] resource production <hidden from users>",
 
 			"Comment [10% cost of adopting new Policies for every 10 [Fungal Bloom] (stacks additively)]",
 
