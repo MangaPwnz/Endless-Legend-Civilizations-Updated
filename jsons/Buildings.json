@@ -875,20 +875,20 @@
 	    "requiredTech": "Agriculture"
 	},
 
-	{
-	    "name": "Research Mycelial Network",
-	    "uniqueTo": "Mykara",
-	    "cost": 100,
-	    "uniques": [
-	        "Only available <in [Capital] cities>",
-	        "Destroyed when the city is captured",
-			"Unbuildable",
-			"Can be purchased for [1200] [Science] [in capital]",
-			//"All newly-trained [non-[Air]] units [in this city] receive the [Mycelial network] promotion",
-			//"[all] units gain the [Mycelial network] promotion",
-	    ],
-	    "requiredTech": "Astronomy"
-	},
+	// {
+	//     "name": "Research Mycelial Network",
+	//     "uniqueTo": "Mykara",
+	//     "cost": 100,
+	//     "uniques": [
+	//         "Only available <in [Capital] cities>",
+	//         "Destroyed when the city is captured",
+	// 		"Unbuildable",
+	// 		"Can be purchased for [1200] [Science] [in capital]",
+	// 		//"All newly-trained [non-[Air]] units [in this city] receive the [Mycelial network] promotion",
+	// 		//"[all] units gain the [Mycelial network] promotion",
+	//     ],
+	//     "requiredTech": "Astronomy"
+	// },
 
 	//
 	//
