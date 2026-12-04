@@ -818,7 +818,12 @@
 			//"Unsellable",
 			"Indicates the capital city",
 			"Destroyed when the city is captured <hidden from users>",
-
+		// Other
+			"Comment [Displays yields from fungal bloom in the buildings menu]",
+			//"[+1 Culture] per [3] population [in capital] <after adopting [Representation]>",
+			"[-1 Happiness] <for every [3] [Owned [Fungal Bloom] Tiles]>",
+			"[+1 Happiness] <after adopting [Meritocracy]> <for every [12] [Owned [Fungal Bloom] Tiles]>",
+		// Hidden
 			"[-5]% Culture cost of natural border growth [in this city] <for every [(9+ [Owned [Fungal Bloom] Tiles])^(0.34 + min(0.22, 0.015*[Owned [Fungal Bloom] Tiles]))]> <hidden from users>",
 			"[+10]% Culture cost of adopting new Policies <when number of [[Owned [Fungal Bloom] Tiles]] is between [11] and [20]> <hidden from users>",
 			"[+20]% Culture cost of adopting new Policies <when number of [[Owned [Fungal Bloom] Tiles]] is between [21] and [30]> <hidden from users>",
@@ -860,13 +865,10 @@
 
 		// Luxury
 			"[+1 Culture] <for every [Owned [{Fungal Bloom} {Luxury resource}] Tiles]> <hidden from users>",
-			"[+1 Culture] <for every [Owned [{Fungal Bloom} {Luxury resource}] Tiles]> <after discovering [Drama and Poetry]> <hidden from users>",
-			"[+2 Culture] <for every [Owned [{Fungal Bloom} {Luxury resource}] Tiles]> <after adopting [Representation]> <hidden from users>",
-		// Other
-			//"[+1 Culture] per [3] population [in capital] <after adopting [Representation]>",
-			"[-1 Happiness] <for every [3] [Owned [Fungal Bloom] Tiles]>",
-			"[+1 Happiness] <after adopting [Meritocracy]> <for every [12] [Owned [Fungal Bloom] Tiles]>",
+			"[+2 Culture] <for every [Owned [{Fungal Bloom} {Luxury resource}] Tiles]> <after discovering [Drama and Poetry]> <hidden from users>",
+			//"[+2 Culture] <for every [Owned [{Fungal Bloom} {Luxury resource}] Tiles]> <after adopting [Representation]> <hidden from users>",
 
+d
 			//"[+1 Food] <for every [Owned [{Fungal Bloom} {Grassland}] Tiles]> <after discovering [Civil Service]>",
 			//"[-1 Food, +1 Production] <for every [Owned [{Fungal Bloom} {Forest}] Tiles]>",
 			//"[+1 Food] <for every [Owned [{Fungal Bloom} {Jungle}] Tiles]>",
