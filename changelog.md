@@ -130,3 +130,4 @@ Nerfs:
 Forgotten:
 - Rebalance all the tech costs. In ancient era they're somewhat cheaper and do not increase in cost with number of cities. Late game they're considerably more expensive.
 - Mercantilism and Big Ben no longer reduces the cost of the tech buildings
+
