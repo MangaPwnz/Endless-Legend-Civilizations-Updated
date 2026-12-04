@@ -68,10 +68,15 @@
 	{
 		"name": "Mycelial network",
 		"uniques": [
-			"[+1] Movement <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
+			//"[+1] Movement <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
+			"Ignores terrain cost <after discovering [Engineering]> <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
 			"[+1] Movement <after discovering [Machinery]> <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
-			"[+1] Movement <if [Research Mycelial Network] is constructed> <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
-			"May Paradrop to [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles up to [10] tiles away <if [Research Mycelial Network] is constructed> <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
+			//"[+1] Movement <starting from the [Industrial era]> <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
+			"[+2] Movement <after discovering [Railroads]> <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
+			"May Paradrop to [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles up to [4] tiles away <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
+			"May Paradrop to [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles up to [6] tiles away <after discovering [Machinery]> <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
+			"May Paradrop to [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles up to [8] tiles away <starting from the [Industrial era]>  <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
+			"May Paradrop to [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles up to [12] tiles away <after discovering [Railroads]> <in [{Fungal Bloom} {non-[Road]} {non-[Railroad]}] tiles>",
 		]
 	},
 	{
@@ -103,7 +108,8 @@
 
 		{
 			"name": "From the Shadows",
-			"uniques": ["Invisible to non-adjacent units",
+			"uniques": [
+            "Invisible to non-adjacent units",
             "May enter foreign tiles without open borders",
             "Can build [Information Brokers] improvements on tiles",
             // "Comment [May build a [Smuggler's Cave] once in City-States. Gains [20 Gold] when building it.]",

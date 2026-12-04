@@ -1,7 +1,11 @@
 [
     // {
-//         "name": "TestingXYZ",
-//         "type": "Founder",
-//         "uniques": ["[+1 Happiness] for each global city following this religion"]
-//     },
+    //     "name": "TestingXYZ",
+    //     "type": "Founder",
+    //     "uniques": [
+    //         "[+1 Happiness] <for every [[non-[in cities following our religion]] Cities of [All] Civilizations]>",
+    //         "Provides [1] [Converts]  <every [1] turns> <after adopting [Theocracy]> <hidden from users>"
+
+    //         ]
+    // },
 ]

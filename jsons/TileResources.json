@@ -86,7 +86,7 @@
 	{
 		"name": "Stone",
 		"resourceType": "Bonus",
-		"terrainsCanBeFoundOn": ["Grassland","Desert","Tundra","Barren Soil","Ash Drifts","Basalt Plains","Lava Swirl","Scorched Wilds"],
+		"terrainsCanBeFoundOn": ["Grassland","Desert","Tundra","Barren Soil","Ash Drifts","Basalt Plains","Lava Swirl","Scorched Wilds", "Badlands"],
 		"production": 1,
 		"improvement": "Quarry",
 		"improvementStats": {"production": 1},
@@ -567,22 +567,11 @@
 			"Stockpiled",
 			"Cannot be traded",
 			"Doesn't generate naturally",
-			//"Excluded from map editor",
-			"Will not be displayed in Civilopedia <for [non-[Forgotten]] Civilizations>",
-			"Not shown on world screen <for [non-[Forgotten]] Civilizations>"
-		]
-	},
-	{ //TEST
-
-		"name": "total_civ_gold",
-		"resourceType": "Strategic",
-		"uniques": [
-			"Stockpiled",
-			"Cannot be traded",
-			"Doesn't generate naturally",
-			//"Excluded from map editor",
-			"Will not be displayed in Civilopedia <for [non-[Forgotten]] Civilizations>",
-			"Not shown on world screen <for [non-[Forgotten]] Civilizations>"
+			"Excluded from map editor",
+			// "Will not be displayed in Civilopedia <for [non-[Forgotten]] Civilizations>",
+			// "Not shown on world screen <for [non-[Forgotten]] Civilizations>",
+			"Will not be displayed in Civilopedia",
+			"Not shown on world screen",
 		]
 	},
 
@@ -595,8 +584,10 @@
 			"Cannot be traded",
 			"Doesn't generate naturally",
 			//"Excluded from map editor",
-			"Will not be displayed in Civilopedia <for [non-[Forgotten]] Civilizations>",
-			"Not shown on world screen <for [non-[Forgotten]] Civilizations>"
+			// "Will not be displayed in Civilopedia <for [non-[Forgotten]] Civilizations>",
+			// "Not shown on world screen <for [non-[Forgotten]] Civilizations>",
+			"Will not be displayed in Civilopedia",
+			"Not shown on world screen",
 		]
 	},
 	{ //TEST
@@ -608,8 +599,10 @@
 			"Cannot be traded",
 			"Doesn't generate naturally",
 			//"Excluded from map editor",
-			"Will not be displayed in Civilopedia <for [non-[Forgotten]] Civilizations>",
-			"Not shown on world screen <for [non-[Forgotten]] Civilizations>"
+			// "Will not be displayed in Civilopedia <for [non-[Forgotten]] Civilizations>",
+			// "Not shown on world screen <for [non-[Forgotten]] Civilizations>",
+			"Will not be displayed in Civilopedia",
+			"Not shown on world screen",
 		]
 	},
 
