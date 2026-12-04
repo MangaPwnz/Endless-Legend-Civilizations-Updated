@@ -5,11 +5,11 @@
     {
 		"name": "Flying",
 		"uniques": [
-            "Ignores terrain cost",
-            "May travel on Water tiles without embarking",
-            "Can pass through impassable tiles",
+            //"Ignores terrain cost",
+            //"May travel on Water tiles without embarking",
+            //"Can pass through impassable tiles",
            // "All tiles cost 1 movement",
-            "Cannot enter ocean tiles",
+           // "Cannot enter ocean tiles",
             "[1] Movement",
 
         ]

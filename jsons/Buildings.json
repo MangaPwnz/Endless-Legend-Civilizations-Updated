@@ -722,10 +722,11 @@
 
 // Allayi2
 {
-	    "name": "AllayiPalace",
+	    "name": "Allayi's Palace",
 	    "uniqueTo": "Allayi2",
 		"replaces": "Palace",
 	    "cost": 0,
+		"food": 3,
 		"production": 3,
 		"gold": 3,
 		"science": 3,
