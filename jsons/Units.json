@@ -601,7 +601,7 @@
 		// Normal Settler stuff
 			"Founds a new city <by consuming this unit> <if [Mykara Palace] is not constructed> <hidden from users>",
 			"Requires at least [2] population",
-			"Excess Food converted to Production when under construction",
+			//"Excess Food converted to Production when under construction",
 		// Unique
 		"Cost increases by [10] when built",
 
@@ -611,7 +611,7 @@
 		"Comment [Costs 167% more production but gains +2 movement and +5 spreads starting from the Industrial era]",
 			"[+167]% production cost <starting from the [Industrial era]> <hidden from users>",
 
-		"Ignores terrain cost <after adopting [Citizenship]>",
+		//"Ignores terrain cost <after adopting [Citizenship]>",
 			//"Comment [Each new era reached increases the number of spreads by 1 and the construction cost by 33%]", //Hidden
 			//	"Can instantly construct a [Fungal Bloom] improvement <[1] additional time(s)> <for every [Era number]> <hidden from users>",
 			//	"[+33]% production cost <during the [Classical era]> <hidden from users>",
