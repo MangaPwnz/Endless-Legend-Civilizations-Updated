@@ -1,5 +1,29 @@
 [
-		// Facility Roundabout
+
+	{
+	"name": "Test building",
+	"uniqueTo": "Mykara",
+	"cost": 7,
+	"uniques": [
+		"Unsellable",
+		"Creates a [Trading Post] improvement on a specific tile",
+		"Remove [Test building] [in all cities] <upon turn end>"
+	]
+},
+{
+	"name": "Test building2",
+	"uniqueTo": "Mykara",
+	"cost": 7,
+	"production": 5,
+	"uniques": [
+		"Unsellable",
+		"Creates a [Fungal Bloom] improvement on a specific tile",
+		"Remove [Test building2] [in all cities] <upon turn end>"
+	]
+}
+	
+	
+	// Facility Roundabout
 		{
 			"name": "Strategic Boost Facility",
 			"cost": 1,
