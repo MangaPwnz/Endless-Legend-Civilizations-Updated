@@ -6,7 +6,7 @@
 	"cost": 7,
 	"uniques": [
 		"Unsellable",
-		"Creates a [Trading post] improvement on a specific tile",
+		"Creates a [Farm] improvement on a specific tile",
 		"Remove [Test building] [in all cities] <upon turn end>"
 	]
 },
