@@ -7,7 +7,7 @@
 	"uniques": [
 		"Unsellable",
 		"Creates a [Farm] improvement on a specific tile",
-		"Remove [Test building] [in all cities] <upon turn end>"
+		//"Remove [Test building] [in all cities] <upon turn end>"
 	]
 },
 {
@@ -18,7 +18,7 @@
 	"uniques": [
 		"Unsellable",
 		"Creates a [Fungal Bloom] improvement on a specific tile",
-		"Remove [Test building2] [in all cities] <upon turn end>"
+		//"Remove [Test building2] [in all cities] <upon turn end>"
 	]
 }
 	
