@@ -380,10 +380,10 @@
 	"cost": 0,
 	"culture": 1.5,
 	"uniques": [
-		"Provides [3] [Converts] <every [1] turns>",
+		"Provides [4] [Converts] <every [1] turns>",
 		"[+1 Happiness]",
 		"Comment [-15% City Strength]",
-		"Instantly gain [60] [Converts] <(modified by game speed)>",
+		//"Instantly gain [60] [Converts] <(modified by game speed)>",
 
 		"Comment [Can only build Military, Defensive, and Convert buildings]", // Implemented in nations
 		"Comment [City yields nullified, except [Culture]]",
@@ -412,8 +412,9 @@
 	"hurryCostModifier": -25,
 	"uniques": [
 		"Comment [Only available in Puppet cities]",
+		"Instantly gain [60] [Converts] <(modified by game speed)>",
 		"Provides [3] [Converts] <every [1] turns>",
-		"Provides [1] [Converts] <every [1] turns> <after adopting [Warrior Code]>",
+		"Provides [2] [Converts] <every [1] turns> <after adopting [Warrior Code]>",
 		"[-3 Happiness]",
 		"[+1 Happiness] <after adopting [Military Caste]>",
 
