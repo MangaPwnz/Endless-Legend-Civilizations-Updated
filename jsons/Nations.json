@@ -515,6 +515,8 @@
 
 		// Fanatic Converts
 			//"[Gold] cost of purchasing [Fanatic Converts] buildings [-50]% <after adopting [Piety]> <hidden from users>",
+			"[+2]% [Faith] <after adopting [Piety Complete]> <for every [[Fanatic Converts] Buildings]>",
+			"[+2 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [1] of [Puppeted] cities> <hidden from users>",
 			"[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [1] of [Puppeted] cities> <hidden from users>",
 			"[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [3] of [Puppeted] cities> <hidden from users>",
 			"[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [10] of [Puppeted] cities> <hidden from users>",

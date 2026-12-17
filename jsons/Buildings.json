@@ -304,46 +304,46 @@
     },
 
 // Guilds
-	{
-		"name": "The Innovators' Guild",
-		"uniqueTo": "Roving Traders",
-		"isNationalWonder": true,
-		"requiredTech": "Guilds",
-		"replaces": "National Treasury",
-		// "cost": 11,
-		"uniques": [
-			"Guild",
-			"[+15]% [Science] from Trade Routes <for every [1] [Remaining [{Major} {Friendly}] Civilizations]>",
-			"Only available <if [Guild] is not constructed>"
-		]
-	},
-	{
-		"name": "The Merchants' Guild",
-		"uniqueTo": "Roving Traders",
-		"isNationalWonder": true,
-		"requiredTech": "Guilds",
-		"replaces": "National Treasury",
-		// "cost": 11,
-		"uniques": [
-			"Guild",
-			"[+15]% [Gold] from Trade Routes <for every [1] [Remaining [{Major} {Friendly}] Civilizations]>",
-			"Only available <if [Guild] is not constructed>"
-		]
-	},
-	{
-		"name": "The Artisans' Guild",
-		"uniqueTo": "Roving Traders",
-		"isNationalWonder": true,
-		"replaces": "National Treasury",
-		"requiredTech": "Guilds",
-		// "cost": 11,
-		"uniques": [
-			"Guild",
-			"[+25]% [Culture] from Trade Routes <for every [1] [Remaining [{Major} {Friendly}] Civilizations]>",
-			"Only available <if [Guild] is not constructed>"
-			//"Unavailable <in cities with a [Guild]>"
-		]
-	},
+	// {
+	// 	"name": "The Innovators' Guild",
+	// 	"uniqueTo": "Roving Traders",
+	// 	"isNationalWonder": true,
+	// 	"requiredTech": "Guilds",
+	// 	"replaces": "National Treasury",
+	// 	// "cost": 11,
+	// 	"uniques": [
+	// 		"Guild",
+	// 		"[+15]% [Science] from Trade Routes <for every [1] [Remaining [{Major} {Friendly}] Civilizations]>",
+	// 		"Only available <if [Guild] is not constructed>"
+	// 	]
+	// },
+	// {
+	// 	"name": "The Merchants' Guild",
+	// 	"uniqueTo": "Roving Traders",
+	// 	"isNationalWonder": true,
+	// 	"requiredTech": "Guilds",
+	// 	"replaces": "National Treasury",
+	// 	// "cost": 11,
+	// 	"uniques": [
+	// 		"Guild",
+	// 		"[+15]% [Gold] from Trade Routes <for every [1] [Remaining [{Major} {Friendly}] Civilizations]>",
+	// 		"Only available <if [Guild] is not constructed>"
+	// 	]
+	// },
+	// {
+	// 	"name": "The Artisans' Guild",
+	// 	"uniqueTo": "Roving Traders",
+	// 	"isNationalWonder": true,
+	// 	"replaces": "National Treasury",
+	// 	"requiredTech": "Guilds",
+	// 	// "cost": 11,
+	// 	"uniques": [
+	// 		"Guild",
+	// 		"[+25]% [Culture] from Trade Routes <for every [1] [Remaining [{Major} {Friendly}] Civilizations]>",
+	// 		"Only available <if [Guild] is not constructed>"
+	// 		//"Unavailable <in cities with a [Guild]>"
+	// 	]
+	// },
 
 
 		// Drakken
@@ -434,14 +434,15 @@
 		"uniqueTo": "Cult of the Eternal End",
 		"requiredBuilding": "Converted village",
 		"cost": 100,
-		"hurryCostModifier": 0,
+		"hurryCostModifier": 25,
 		"uniques": [
 			"Comment [Only available in Puppet cities]",
-			"[-3 Happiness]",
-			"[+1 Happiness] <after adopting [Organized Religion]>",
+			"[-4 Happiness]",
+			"[+2 Faith] [in capital] <after adopting [Organized Religion]>",
 			//"Comment [This costs 50% less after adopting [Piety]]", // Real effect in nations.json
 			"Comment [Capital gains +1/+2/+3 [Faith] per 2 population after building 1/3/10 [Fanatic Converts]]", // Real effect in nations.json
 			"Comment [Gain 1 additional Founder belief after building 6 [Fanatic Converts] if you have adopted [Theocracy]]", // Real effect in nations.json
+			"Comment [+2% [Faith] after finishing [Piety]]", // Real effect in nations.json
 
 			"Comment [ ]",
 			"Unavailable <in cities with a [\"Willing\" Converts]>",
@@ -481,9 +482,9 @@
             "Comment [[+20 Food] × Era (modified by game speed). Consumes 1 [Resource Stockpile] per turn; automatically removed when depleted.]",
             "Instantly consumes [1] [Resource Stockpile] <when above [0] [Resource Stockpile]> <upon turn start> <hidden from users>",
             "[+60 Food] <on [Marathon] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
-            "[+24 Food] <on [Epic] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
-            "[+16 Food] <on [Standard] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
-            "[+11 Food] <on [Quick] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
+            "[+30 Food] <on [Epic] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
+            "[+20 Food] <on [Standard] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
+            "[+14 Food] <on [Quick] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
             "Destroyed when the city is captured <hidden from users>",
             "Only available <when above [0] [Resource Stockpile]> <hidden from users>",
             "Remove [Food Stockpiles] [Capital]  <upon turn end> <when below [1] [Resource Stockpile]> <hidden from users>"
@@ -510,11 +511,30 @@
     },
 
     {
+        "name": "Willing Convert - Labor",
+        "uniqueTo": "Cult of the Eternal End",
+        "cost": 10,
+        "uniques": [
+            "Costs [200] [Converts] <(modified by game speed)> <before adopting [Honor Complete]>", // add lower price with honor?
+            "Costs [160] [Converts] <(modified by game speed)> <after adopting [Honor Complete]>", // add lower price with honor?
+            "Can be purchased for [0] [Gold] [in all cities]",
+            "Instantly gain [1] [Resource Stockpile]",
+
+            "Unbuildable <hidden from users>",
+            "Shown while unbuilable <before discovering [Civil Service]>",
+            "Will not be displayed in Civilopedia",
+            "ConvertFilter <hidden from users>",
+            "Suppress warning [unique \"ConvertFilter]",
+
+            "Remove [Willing Convert - Labor] [in this city] <hidden from users>"
+        ]
+    },
+    {
         "name": "Willing Convert - Warrior",
         "uniqueTo": "Cult of the Eternal End",
         "cost": 10,
         "uniques": [
-            "Costs [90] [Converts] <(modified by game speed)>",
+            "Costs [80] [Converts] <(modified by game speed)>",
             "Can be purchased for [0] [Gold] [in all cities]",
             "Free [Warrior] appears",
             "Only available <before discovering [Civil Service]>",
