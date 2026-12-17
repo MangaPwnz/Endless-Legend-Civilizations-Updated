@@ -518,8 +518,8 @@
 			"[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [1] of [Puppeted] cities> <hidden from users>",
 			"[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [3] of [Puppeted] cities> <hidden from users>",
 			"[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [10] of [Puppeted] cities> <hidden from users>",
-			"Gain a free [Founder] belief <if [Fanatic Converts] is constructed in at least [6] of [Puppeted] cities> <upon turn end> <after adopting [Free Religion]> <when between [0] and [0] [cultist_founder_bool]> <hidden from users>",
-			"Instantly gain [1] [cultist_founder_bool] <if [Fanatic Converts] is constructed in at least [6] of [Puppeted] cities> <upon turn start> <when between [0] and [0] [cultist_founder_bool]> <hidden from users>",
+			"Gain a free [Founder] belief <if [Fanatic Converts] is constructed in at least [6] of [Puppeted] cities> <upon turn end> <after adopting [Theocracy]> <when between [0] and [0] [cultist_founder_bool]> <hidden from users>",
+			"Instantly gain [1] [cultist_founder_bool] <if [Fanatic Converts] is constructed in at least [6] of [Puppeted] cities> <upon turn start> <after adopting [Theocracy]> <when between [0] and [0] [cultist_founder_bool]> <hidden from users>",
 
 
 		],
