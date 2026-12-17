@@ -480,7 +480,7 @@
 			//"[+15 Food] <when above [0] [Resource Stockpile]>",
             "Comment [[+20 Food] × Era (modified by game speed). Consumes 1 [Resource Stockpile] per turn; automatically removed when depleted.]",
             "Instantly consumes [1] [Resource Stockpile] <when above [0] [Resource Stockpile]> <upon turn start> <hidden from users>",
-            "[+48 Food] <on [Marathon] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
+            "[+60 Food] <on [Marathon] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
             "[+24 Food] <on [Epic] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
             "[+16 Food] <on [Standard] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
             "[+11 Food] <on [Quick] game speed> <when above [0] [Resource Stockpile]> <for every [[Era number] + 1]> <hidden from users>",
