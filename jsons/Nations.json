@@ -84,7 +84,7 @@
 			"Comment [Sources of Food gives Gold instead]",
 			"Comment [Growth bonuses gives relative Gold instead]",
 
-			"[+1 Gold] from every [resource] <for [AI player] Civilizations><hidden from users>",
+			"[+1 Gold] from every [resource] <for [AI player] Civilizations> <hidden from users>",
 
 			"Comment [No natural growth in all cities]",
 				"Nullifies Growth [in all cities] <for [Human player] Civilizations><hidden from users>",
@@ -499,8 +499,24 @@
 				"[Military] units gain the [Zealot] promotion <hidden from users>",
 			//"Comment [Any puppeted city becomes a [Converted village]. Removing all yields but giving free [Converts]]",
 			"Gain a free [Converted village] [in puppeted cities]",
-				"Cannot build [{non-[Barracks]} {non-[Armory]} {non-[Walls]} {non-[Castle]} {non-[ConvertFilter]}] buildings <in [Puppeted] cities> <hidden from users>",
-				"[-15]% Strength for cities <in cities with a [Converted village]> <hidden from users>",
+				"Cannot build [{non-[Monument]} {non-[Barracks]} {non-[Armory]} {non-[Military Academy]} {non-[Walls]} {non-[Castle]} {non-[Arsenal]} {non-[Military Base]} {non-[ConvertFilter]} {non-[Faith]}] buildings <in [Puppeted] cities> <hidden from users>",
+
+				"Cannot build [Barracks] buildings <in [Puppeted] cities> <in cities without a [\"Willing\" Converts]> <hidden from users>",
+				"Cannot build [Armory] buildings <in [Puppeted] cities> <in cities without a [\"Willing\" Converts]> <hidden from users>",
+				"Cannot build [Military Academy] buildings <in [Puppeted] cities> <in cities without a [\"Willing\" Converts]> <hidden from users>",
+				"Cannot build [Walls] buildings <in [Puppeted] cities> <in cities without a [\"Willing\" Converts]> <hidden from users>",
+				"Cannot build [Castle] buildings <in [Puppeted] cities> <in cities without a [\"Willing\" Converts]> <hidden from users>",
+				"Cannot build [Arsenal] buildings <in [Puppeted] cities> <in cities without a [\"Willing\" Converts]> <hidden from users>",
+				"Cannot build [Military Base] buildings <in [Puppeted] cities> <in cities without a [\"Willing\" Converts]> <hidden from users>",
+				"Cannot build [{Military} {Land}] units <in [Puppeted] cities> <in cities without a [\"Willing\" Converts]> <hidden from users>",
+				//"Cannot build [{Civilian} {Land} {non-[Religious]}] units <in [Puppeted] cities> <hidden from users>",
+
+				"Cannot build [Religious Unit] units <in [Puppeted] cities> <in cities without a [Fanatic Converts]> <hidden from users>",
+				"Cannot build [Faith] buildings <in [Puppeted] cities> <in cities without a [Fanatic Converts]> <hidden from users>",
+				"May buy [\"Willing\" Converts] buildings for [400] [Gold] [Puppeted] <(modified by game speed)> <hidden from users>",
+				"May buy [Fanatic Converts] buildings for [500] [Gold] [Puppeted] <(modified by game speed)> <hidden from users>",
+
+				"[-50]% Strength for cities <in cities with a [Converted village]> <in cities without a [\"Willing\" Converts]> <hidden from users>",
 			"Comment [Can use [Converts] to buy units from the [Warrior] path]",
 
 		// FAITH
@@ -515,13 +531,13 @@
 
 		// Fanatic Converts
 			//"[Gold] cost of purchasing [Fanatic Converts] buildings [-50]% <after adopting [Piety]> <hidden from users>",
-			"[+2]% [Faith] <after adopting [Piety Complete]> <for every [[Fanatic Converts] Buildings]>",
-			"[+2 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [1] of [Puppeted] cities> <hidden from users>",
-			"[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [1] of [Puppeted] cities> <hidden from users>",
-			"[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [3] of [Puppeted] cities> <hidden from users>",
-			"[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [10] of [Puppeted] cities> <hidden from users>",
-			"Gain a free [Founder] belief <if [Fanatic Converts] is constructed in at least [6] of [Puppeted] cities> <upon turn end> <after adopting [Theocracy]> <when between [0] and [0] [cultist_founder_bool]> <hidden from users>",
-			"Instantly gain [1] [cultist_founder_bool] <if [Fanatic Converts] is constructed in at least [6] of [Puppeted] cities> <upon turn start> <after adopting [Theocracy]> <when between [0] and [0] [cultist_founder_bool]> <hidden from users>",
+			// "[+2]% [Faith] <after adopting [Piety Complete]> <for every [[Fanatic Converts] Buildings]>",
+			// "[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [1] of [Puppeted] cities> <hidden from users>",
+			// "[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [3] of [Puppeted] cities> <hidden from users>",
+			// "[+1 Faith] per [2] population [in capital] <if [Fanatic Converts] is constructed in at least [10] of [Puppeted] cities> <hidden from users>",
+			"[+1 Faith] per [6] population [in capital] <for every [[Fanatic Converts] Buildings]>",
+			"Gain a free [Founder] belief <if [Fanatic Converts] is constructed in at least [1] of [Puppeted] cities> <upon turn end> <after adopting [Piety Complete]> <when between [0] and [0] [cultist_founder_bool]> <hidden from users>",
+			"Instantly gain [1] [cultist_founder_bool] <if [Fanatic Converts] is constructed in at least [1] of [Puppeted] cities> <upon turn start> <after adopting [Piety Complete]> <when between [0] and [0] [cultist_founder_bool]> <hidden from users>",
 
 
 		],
@@ -909,7 +925,7 @@
 		"name": "Mykara",
 		"leaderName": "Toth Agnes",
 		"adjective": ["Mykara"],
-		"startBias":["Jungle"],
+		"startBias":["Coast"],
 		"preferredVictoryType": "Scientific",
 		"personality": "MykaraPersonality",
 
