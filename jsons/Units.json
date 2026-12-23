@@ -405,14 +405,20 @@
 		"uniqueTo": "Cult of the Eternal End",
 		"replaces": "Swordsman",
 		"movement": 2,
-		"strength": 15,
+		"strength": 10,
 		"cost": 75,
-		"requiredTech": "Iron Working",
+		"requiredTech": "Bronze Working",
 		"upgradesTo": "Longswordsman",
 		"obsoleteTech": "Steel",
 		"promotions": [],
 		"hurryCostModifier": 0,
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"uniques": [
+			"Unavailable <before discovering [Philosophy]> <before discovering [Iron Working]>",
+			"[+2] Strength <after discovering [Philosophy]>",
+			"[+2] Strength <after discovering [Iron Working]>",
+			"[+2] Strength <after discovering [Theology]>"
+		]
 	},
 	// {
 	// 	"name": "Exid the Chosen",
