@@ -958,8 +958,10 @@
 
 			"Comment [--- Thriving Capital --- ]",
 				"[10] Unit Supply",
-				"[-100]% Food consumption by [Unemployed] [in capital] <after discovering [Biology]>",
+				//"[-100]% Food consumption by [Unemployed] [in capital] <after discovering [Biology]>",
+				//"[+5]% growth [in capital] <in cities with at least [30] [Population]> <for every [max(0, ([[Population] in [Capital] Cities]) - 30)]>",
 				"[+15]% [Food] [in capital]",
+				"[+15]% Food is carried over after population increases [in capital]",
 
 			"[Land] units gain the [Mycelial network] promotion",
 			],
