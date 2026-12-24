@@ -574,7 +574,7 @@
         "uniqueTo": "Cult of the Eternal End",
         "cost": 0,
         "uniques": [
-            "Costs [105] [Converts] <(modified by game speed)>",
+            "Costs [110] [Converts] <(modified by game speed)>",
             "Can be purchased for [0] [Gold] [in all cities]",
             "Free [Fanatic] appears",
             "Only available <after discovering [Bronze Working]> <before discovering [Gunpowder]>",
@@ -594,7 +594,7 @@
         "uniqueTo": "Cult of the Eternal End",
         "cost": 0,
         "uniques": [
-            "Costs [120] [Converts] <(modified by game speed)>",
+            "Costs [140] [Converts] <(modified by game speed)>",
             "Can be purchased for [0] [Gold] [in all cities]",
             "Free [Longswordsman] appears",
             "Only available <after discovering [Steel]> <before discovering [Gunpowder]>",
@@ -614,7 +614,7 @@
         "uniqueTo": "Cult of the Eternal End",
         "cost": 0,
         "uniques": [
-            "Costs [135] [Converts] <(modified by game speed)>",
+            "Costs [160] [Converts] <(modified by game speed)>",
             "Can be purchased for [0] [Gold] [in all cities]",
             "Free [Musketman] appears",
             "Only available <after discovering [Gunpowder]> <before discovering [Rifling]>",
@@ -633,7 +633,7 @@
         "uniqueTo": "Cult of the Eternal End",
         "cost": 0,
         "uniques": [
-            "Costs [150] [Converts] <(modified by game speed)>",
+            "Costs [200] [Converts] <(modified by game speed)>",
             "Can be purchased for [0] [Gold] [in all cities]",
             "Free [Rifleman] appears",
             "Only available <after discovering [Rifling]> <before discovering [Replaceable Parts]>",
@@ -652,7 +652,7 @@
         "uniqueTo": "Cult of the Eternal End",
         "cost": 0,
         "uniques": [
-            "Costs [330] [Converts] <(modified by game speed)>",
+            "Costs [250] [Converts] <(modified by game speed)>",
             "Can be purchased for [0] [Gold] [in all cities]",
             "Free [Great War Infantry] appears",
             "Only available <after discovering [Replaceable Parts]> <before discovering [Plastics]>",
@@ -671,7 +671,7 @@
         "uniqueTo": "Cult of the Eternal End",
         "cost": 0,
         "uniques": [
-            "Costs [360] [Converts] <(modified by game speed)>",
+            "Costs [300] [Converts] <(modified by game speed)>",
             "Can be purchased for [0] [Gold] [in all cities]",
             "Free [Infantry] appears",
             "Only available <after discovering [Plastics]> <before discovering [Mobile Tactics]>",
@@ -690,7 +690,7 @@
         "uniqueTo": "Cult of the Eternal End",
         "cost": 0,
         "uniques": [
-            "Costs [450] [Converts] <(modified by game speed)>",
+            "Costs [360] [Converts] <(modified by game speed)>",
             "Can be purchased for [0] [Gold] [in all cities]",
             "Free [Mechanized Infantry] appears",
             "Only available <after discovering [Mobile Tactics]>",
