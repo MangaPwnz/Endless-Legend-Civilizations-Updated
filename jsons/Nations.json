@@ -785,7 +785,8 @@
 		"uniqueName": "Neptunian",
 		"uniques": [
 			"Comment [Harbor and Seaport tile bonuses also applies to Water tiles without resources.]",
-			"[+1 Production] from every [Fresh Water]",
+			"[+1 Production, -1 Gold] from every [Fresh Water]",
+			//"[+2 Production] in cities on [Fresh Water] tiles",
 			"[+1 Production] from every [Fresh Water] <after discovering [Navigation]>",
 
 			"[+1 Production] from every [Water] <in cities with a [Harbor]> <hidden from users>",
