@@ -957,7 +957,7 @@
 				//"[-50]% [Luxury] resource production <hidden from users>",
 
 			"Comment [10% cost of adopting new Policies for every 10 [Fungal Bloom] (stacks additively)]",
-
+			"[-50]% Gold cost of acquiring tiles [in capital]",
 			"Comment [--- Thriving Capital --- ]",
 				"[10] Unit Supply",
 				//"[-100]% Food consumption by [Unemployed] [in capital] <after discovering [Biology]>",
